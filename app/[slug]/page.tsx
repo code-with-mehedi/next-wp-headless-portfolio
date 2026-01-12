@@ -65,7 +65,7 @@ export async function generateMetadata({
     title: page.title.rendered,
     description,
     slug: page.slug,
-    basePath: "", // Top-level route, no base path
+    basePath: "pages",
   });
 }
 
